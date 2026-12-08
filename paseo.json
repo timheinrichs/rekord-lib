@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "app": {
+      "type": "service",
+      "command": "npm run tauri",
+      "port": 1420
+    },
+    "test": {
+      "command": "npm test"
+    },
+    "build-web": {
+      "command": "npm run build"
+    },
+    "e2e": {
+      "command": "npm run e2e"
+    }
+  }
+}
